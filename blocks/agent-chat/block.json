@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "not-a-bot-ai-ai-agent/agent-chat",
+	"version": "1.1.0",
+	"title": "not-a-bot.ai AI agent",
+	"category": "widgets",
+	"icon": "format-chat",
+	"description": "Your not-a-bot.ai AI agent's chat, inside the page.",
+	"keywords": [ "chat", "AI agent", "not-a-bot" ],
+	"textdomain": "not-a-bot-ai-ai-agent",
+	"attributes": {
+		"agent": { "type": "string", "default": "" },
+		"height": { "type": "number", "default": 600 },
+		"title": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true }
+	},
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}
